@@ -1,0 +1,6 @@
+@ComputersManager_HostAddress = http://localhost:5010
+
+GET {{ComputersManager_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
